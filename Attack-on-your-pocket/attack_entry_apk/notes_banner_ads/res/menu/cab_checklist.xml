@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_move_to_top_vector" android:id="@id/cab_move_to_top" android:title="@string/move_to_top" android:showAsAction="always" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_move_to_bottom_vector" android:id="@id/cab_move_to_bottom" android:title="@string/move_to_bottom" android:showAsAction="always" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_edit_vector" android:id="@id/cab_rename" android:title="@string/rename" android:showAsAction="always" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_delete_vector" android:id="@id/cab_delete" android:title="@string/delete" android:showAsAction="always" app:showAsAction="always" />
+</menu>

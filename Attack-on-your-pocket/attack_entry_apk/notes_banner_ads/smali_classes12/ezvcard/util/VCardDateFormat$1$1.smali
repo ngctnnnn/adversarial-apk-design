@@ -1,0 +1,63 @@
+.class Lezvcard/util/VCardDateFormat$1$1;
+.super Ljava/text/SimpleDateFormat;
+.source "VCardDateFormat.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lezvcard/util/VCardDateFormat$1;->getDateFormat(Ljava/util/TimeZone;)Ljava/text/DateFormat;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lezvcard/util/VCardDateFormat$1;
+
+
+# direct methods
+.method constructor <init>(Lezvcard/util/VCardDateFormat$1;Ljava/lang/String;Ljava/util/Locale;)V
+    .locals 0
+    .param p1, "this$0"    # Lezvcard/util/VCardDateFormat$1;
+    .param p2, "x0"    # Ljava/lang/String;
+    .param p3, "x1"    # Ljava/util/Locale;
+
+    .line 78
+    iput-object p1, p0, Lezvcard/util/VCardDateFormat$1$1;->this$0:Lezvcard/util/VCardDateFormat$1;
+
+    invoke-direct {p0, p2, p3}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public format(Ljava/util/Date;Ljava/lang/StringBuffer;Ljava/text/FieldPosition;)Ljava/lang/StringBuffer;
+    .locals 3
+    .param p1, "date"    # Ljava/util/Date;
+    .param p2, "toAppendTo"    # Ljava/lang/StringBuffer;
+    .param p3, "fieldPosition"    # Ljava/text/FieldPosition;
+
+    .line 81
+    invoke-super {p0, p1, p2, p3}, Ljava/text/SimpleDateFormat;->format(Ljava/util/Date;Ljava/lang/StringBuffer;Ljava/text/FieldPosition;)Ljava/lang/StringBuffer;
+
+    move-result-object v0
+
+    .line 84
+    .local v0, "sb":Ljava/lang/StringBuffer;
+    invoke-virtual {v0}, Ljava/lang/StringBuffer;->length()I
+
+    move-result v1
+
+    add-int/lit8 v1, v1, -0x2
+
+    const/16 v2, 0x3a
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuffer;->insert(IC)Ljava/lang/StringBuffer;
+
+    .line 86
+    return-object v0
+.end method

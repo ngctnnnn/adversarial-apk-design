@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="by_days">
+        <item quantity="other">%d ימים</item>
+        <item quantity="one">יום %d</item>
+        <item quantity="two">%d ימים</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="other">%d שעות</item>
+        <item quantity="one">שעה %d</item>
+        <item quantity="two">%d שעות</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="other">%d דקות</item>
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">%d דקות</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="other">%d חודשים</item>
+        <item quantity="one">חודש %d</item>
+        <item quantity="two">%d חודשים</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="other">%d שניות</item>
+        <item quantity="one">שניה %d</item>
+        <item quantity="two">%d שניות</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="other">%d שבועות</item>
+        <item quantity="one">שבוע %d</item>
+        <item quantity="two">%d שבועות</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="other">%d שנים</item>
+        <item quantity="one">שנה %d</item>
+        <item quantity="two">%d שנים</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="other">%d עמודות</item>
+        <item quantity="one">עמודה %d</item>
+        <item quantity="two">%d עמודות</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d ימים</item>
+        <item quantity="one">יום</item>
+        <item quantity="two">%d ימים</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="other">לפני %d ימים</item>
+        <item quantity="one">לפני יום %d</item>
+        <item quantity="two">לפני %d ימים</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="other">%d אנשי קשר</item>
+        <item quantity="one">איש קשר %d</item>
+        <item quantity="two">%d אנשי קשר</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="other">%d פריטים</item>
+        <item quantity="one">פריט %d</item>
+        <item quantity="two">%d פריטים</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="other">אזהרה: אתה מוחק את תיקיות%d</item>
+        <item quantity="one">אזהרה: אתה מוחק את תיקיית%d</item>
+        <item quantity="two">אזהרה: אתה מוחק את תיקיות%d</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="other">מוחק %d פריטים</item>
+        <item quantity="one">מוחק פריט %d</item>
+        <item quantity="two">מוחק %d פריטים</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d שעות</item>
+        <item quantity="one">שעה</item>
+        <item quantity="two">%d שעות</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="other">לפני %d שעות</item>
+        <item quantity="one">לפני שעה %d</item>
+        <item quantity="two">לפני %d שעות</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">%d ימים</item>
+        <item quantity="one">יום %d</item>
+        <item quantity="two">%d ימים</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="other">%d שעות</item>
+        <item quantity="one">שעה %d</item>
+        <item quantity="two">%d שעות</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="other">%d דקות</item>
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">%d דקות</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="other">%d חודשים</item>
+        <item quantity="one">חודש %d</item>
+        <item quantity="two">%d חודשים</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="other">%d שניות</item>
+        <item quantity="one">שניה %d</item>
+        <item quantity="two">%d שניות</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="other">%d שבועות</item>
+        <item quantity="one">שבוע %d</item>
+        <item quantity="two">%d שבועות</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="other">%d שנים</item>
+        <item quantity="one">שנה %d</item>
+        <item quantity="two">%d שנים</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d פריטים</item>
+        <item quantity="one">פריט %d</item>
+        <item quantity="two">%d פריטים</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d דקות</item>
+        <item quantity="one">דקה</item>
+        <item quantity="two">%d דקות</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="other">לפני %d דקות</item>
+        <item quantity="one">לפני דקה %d</item>
+        <item quantity="two">לפני %d דקות</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d חודשים</item>
+        <item quantity="one">חודש</item>
+        <item quantity="two">%d חודשים</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="other">לפני %d חודשים</item>
+        <item quantity="one">לפני חודש %d</item>
+        <item quantity="two">לפני %d חודשים</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="other">מעביר %d פריטים לאשפה</item>
+        <item quantity="one">מעביר פריט %d לאשפה</item>
+        <item quantity="two">מעביר %d פריטים לאשפה</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">%d התראות חדשות</item>
+        <item quantity="two">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="num_checked_items">
+        <item quantity="other">%d פריטים מסומנים</item>
+        <item quantity="one">%d פריט מסומן</item>
+        <item quantity="two">%d פריטים מסומנים</item>
+    </plurals>
+    <plurals name="row_counts">
+        <item quantity="other">%d שורות</item>
+        <item quantity="one">שורה %d</item>
+        <item quantity="two">%d שורות</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d שניות</item>
+        <item quantity="one">שנייה</item>
+        <item quantity="two">%d שניות</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="other">לפני %d שניות</item>
+        <item quantity="one">לפני שניה %d</item>
+        <item quantity="two">לפני %d שניות</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="other">תקופת הניסיון שלך תפוג בעוד %d ימים.</item>
+        <item quantity="one">תקופת הניסיון שלך תפוג בעוד יום %d.</item>
+        <item quantity="two">תקופת הניסיון שלך תפוג בעוד %d ימים.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d שבועות</item>
+        <item quantity="one">שבוע</item>
+        <item quantity="two">%d שבועות</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="other">לפני %d שבועות</item>
+        <item quantity="one">לפני שבוע %d</item>
+        <item quantity="two">לפני %d שבועות</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="other">%d שנים</item>
+        <item quantity="one">שנה</item>
+        <item quantity="two">%d שנים</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="other">לפני %d שנים</item>
+        <item quantity="one">לפני שנה %d</item>
+        <item quantity="two">לפני %d שנים</item>
+    </plurals>
+</resources>

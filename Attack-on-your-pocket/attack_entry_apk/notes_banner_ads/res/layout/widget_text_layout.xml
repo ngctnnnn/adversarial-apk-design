@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/widget_text_holder" android:padding="@dimen/normal_margin" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="start" android:id="@id/widget_text_left" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:gravity="center_horizontal" android:id="@id/widget_text_center" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:gravity="end" android:id="@id/widget_text_right" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:gravity="start" android:id="@id/widget_text_left_monospace" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fontFamily="monospace" />
+    <TextView android:gravity="center_horizontal" android:id="@id/widget_text_center_monospace" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fontFamily="monospace" />
+    <TextView android:gravity="end" android:id="@id/widget_text_right_monospace" android:background="@null" android:padding="@dimen/small_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fontFamily="monospace" />
+</RelativeLayout>

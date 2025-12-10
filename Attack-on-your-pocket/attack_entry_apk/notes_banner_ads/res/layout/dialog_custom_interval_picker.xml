@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/dialog_custom_interval_scrollview" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/dialog_custom_interval_holder" android:paddingLeft="@dimen/activity_margin" android:paddingTop="@dimen/activity_margin" android:paddingRight="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <org.fossify.commons.views.MyTextInputLayout android:id="@id/dialog_custom_interval_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/value">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/bigger_text_size" android:id="@id/dialog_custom_interval_value" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="5" android:digits="\ 0123456789" android:inputType="number" android:textCursorDrawable="@null" />
+        </org.fossify.commons.views.MyTextInputLayout>
+        <RadioGroup android:id="@id/dialog_radio_view" android:paddingTop="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <org.fossify.commons.views.MyCompatRadioButton android:id="@id/dialog_radio_seconds" android:paddingTop="@dimen/activity_margin" android:paddingBottom="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/seconds_raw" />
+            <org.fossify.commons.views.MyCompatRadioButton android:id="@id/dialog_radio_minutes" android:paddingTop="@dimen/activity_margin" android:paddingBottom="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/minutes_raw" />
+            <org.fossify.commons.views.MyCompatRadioButton android:id="@id/dialog_radio_hours" android:paddingTop="@dimen/activity_margin" android:paddingBottom="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/hours_raw" />
+            <org.fossify.commons.views.MyCompatRadioButton android:id="@id/dialog_radio_days" android:paddingTop="@dimen/activity_margin" android:paddingBottom="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/days_raw" />
+        </RadioGroup>
+    </LinearLayout>
+</ScrollView>

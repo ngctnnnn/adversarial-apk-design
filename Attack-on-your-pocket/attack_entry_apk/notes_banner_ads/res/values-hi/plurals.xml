@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d नई सूचनाएं</item>
+        <item quantity="one">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="num_checked_items">
+        <item quantity="other">%d चेक किए गए आइटम</item>
+        <item quantity="one">%d चेक किया गया आइटम</item>
+    </plurals>
+</resources>

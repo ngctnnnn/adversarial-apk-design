@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/export_notes_scrollview" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/export_notes_holder" android:paddingTop="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <org.fossify.commons.views.MyTextInputLayout android:id="@id/export_notes_filename_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/medium_margin" android:hint="@string/filename_without_json" android:paddingStart="@dimen/activity_margin" android:paddingEnd="@dimen/activity_margin">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/bigger_text_size" android:id="@id/export_notes_filename" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:textCursorDrawable="@null" />
+        </org.fossify.commons.views.MyTextInputLayout>
+    </LinearLayout>
+</ScrollView>

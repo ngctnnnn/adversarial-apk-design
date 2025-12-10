@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/open_file_holder" android:paddingTop="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/activity_margin" android:paddingEnd="@dimen/activity_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <org.fossify.commons.views.MyTextInputLayout android:id="@id/open_file_filename_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/activity_margin" android:hint="@string/path">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/open_file_filename" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/UnclickableEditText" />
+    </org.fossify.commons.views.MyTextInputLayout>
+    <RadioGroup android:id="@id/open_file_type" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <org.fossify.commons.views.MyCompatRadioButton android:id="@id/open_file_update_file" android:paddingTop="@dimen/normal_margin" android:paddingBottom="@dimen/normal_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checked="true" android:text="@string/update_file_at_note" />
+        <org.fossify.commons.views.MyCompatRadioButton android:id="@id/open_file_content_only" android:paddingTop="@dimen/normal_margin" android:paddingBottom="@dimen/normal_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/only_import_file_content" />
+    </RadioGroup>
+</LinearLayout>

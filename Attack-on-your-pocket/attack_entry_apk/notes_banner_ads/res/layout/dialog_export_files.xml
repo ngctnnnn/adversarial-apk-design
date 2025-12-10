@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/export_files_holder" android:padding="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <org.fossify.commons.views.MyTextInputLayout android:id="@id/folder_path_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/activity_margin" android:hint="@string/path">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/folder_path" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/UnclickableEditText" />
+    </org.fossify.commons.views.MyTextInputLayout>
+    <org.fossify.commons.views.MyTextInputLayout android:id="@id/extension_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/extension">
+        <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/bigger_text_size" android:id="@id/extension" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:textCursorDrawable="@null" />
+    </org.fossify.commons.views.MyTextInputLayout>
+</LinearLayout>

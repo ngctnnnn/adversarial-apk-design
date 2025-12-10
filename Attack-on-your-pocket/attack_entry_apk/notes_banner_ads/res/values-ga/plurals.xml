@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="by_days">
+        <item quantity="other">%d laethanta</item>
+        <item quantity="one">%d lá</item>
+        <item quantity="two">%d laethanta</item>
+        <item quantity="few">%d laethanta</item>
+        <item quantity="many">%d laethanta</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="other">%d uair an chloig</item>
+        <item quantity="one">%d uair</item>
+        <item quantity="two">%d uair an chloig</item>
+        <item quantity="few">%d uair an chloig</item>
+        <item quantity="many">%d uair an chloig</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="other">%d nóiméad</item>
+        <item quantity="one">%d nóiméad</item>
+        <item quantity="two">%d nóiméad</item>
+        <item quantity="few">%d nóiméad</item>
+        <item quantity="many">%d nóiméad</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="other">%d míonna</item>
+        <item quantity="one">%d mí</item>
+        <item quantity="two">%d míonna</item>
+        <item quantity="few">%d míonna</item>
+        <item quantity="many">%d míonna</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="other">%d soicind</item>
+        <item quantity="one">%d soicind</item>
+        <item quantity="two">%d soicind</item>
+        <item quantity="few">%d soicind</item>
+        <item quantity="many">%d soicind</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="other">%d seachtaine</item>
+        <item quantity="one">%d seachtain</item>
+        <item quantity="two">%d seachtaine</item>
+        <item quantity="few">%d seachtaine</item>
+        <item quantity="many">%d seachtaine</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="other">%d bliana</item>
+        <item quantity="one">%d bhliain</item>
+        <item quantity="two">%d bliana</item>
+        <item quantity="few">%d bliana</item>
+        <item quantity="many">%d bliana</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="other">%d colúin</item>
+        <item quantity="one">%d colún</item>
+        <item quantity="two">%d colúin</item>
+        <item quantity="few">%d colúin</item>
+        <item quantity="many">%d colúin</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d laethanta</item>
+        <item quantity="one">%d lá</item>
+        <item quantity="two">%d laethanta</item>
+        <item quantity="few">%d laethanta</item>
+        <item quantity="many">%d laethanta</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="other">%d lá roimhe sin</item>
+        <item quantity="one">%d lá roimhe</item>
+        <item quantity="two">%d lá roimhe sin</item>
+        <item quantity="few">%d lá roimhe sin</item>
+        <item quantity="many">%d lá roimhe sin</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="other">%d teagmhálaí</item>
+        <item quantity="one">%d teagmháil</item>
+        <item quantity="two">%d teagmhálaí</item>
+        <item quantity="few">%d teagmhálaí</item>
+        <item quantity="many">%d teagmhálaí</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="other">%d míreanna</item>
+        <item quantity="one">%d mír</item>
+        <item quantity="two">%d míreanna</item>
+        <item quantity="few">%d míreanna</item>
+        <item quantity="many">%d míreanna</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="other">RABHADH: Tá tú ag scriosadh %d fillteán</item>
+        <item quantity="one">RABHADH: Tá fillteán %d á scriosadh agat</item>
+        <item quantity="two">RABHADH: Tá tú ag scriosadh %d fillteán</item>
+        <item quantity="few">RABHADH: Tá tú ag scriosadh %d fillteán</item>
+        <item quantity="many">RABHADH: Tá tú ag scriosadh %d fillteán</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="other">%d míreanna á scriosadh</item>
+        <item quantity="one">%d mír á scriosadh</item>
+        <item quantity="two">%d míreanna á scriosadh</item>
+        <item quantity="few">%d míreanna á scriosadh</item>
+        <item quantity="many">%d míreanna á scriosadh</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d uair an chloig</item>
+        <item quantity="one">%d uair</item>
+        <item quantity="two">%d uair an chloig</item>
+        <item quantity="few">%d uair an chloig</item>
+        <item quantity="many">%d uair an chloig</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="other">%d uair an chloig roimhe sin</item>
+        <item quantity="one">%d uair roimhe sin</item>
+        <item quantity="two">%d uair an chloig roimhe sin</item>
+        <item quantity="few">%d uair an chloig roimhe sin</item>
+        <item quantity="many">%d uair an chloig roimhe sin</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">%d laethanta</item>
+        <item quantity="one">%d lá</item>
+        <item quantity="two">%d laethanta</item>
+        <item quantity="few">%d laethanta</item>
+        <item quantity="many">%d laethanta</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="other">%d uair an chloig</item>
+        <item quantity="one">%d uair</item>
+        <item quantity="two">%d uair an chloig</item>
+        <item quantity="few">%d uair an chloig</item>
+        <item quantity="many">%d uair an chloig</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="other">%d nóiméad</item>
+        <item quantity="one">%d nóiméad</item>
+        <item quantity="two">%d nóiméad</item>
+        <item quantity="few">%d nóiméad</item>
+        <item quantity="many">%d nóiméad</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="other">%d míonna</item>
+        <item quantity="one">%d mí</item>
+        <item quantity="two">%d míonna</item>
+        <item quantity="few">%d míonna</item>
+        <item quantity="many">%d míonna</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="other">%d soicind</item>
+        <item quantity="one">%d soicind</item>
+        <item quantity="two">%d soicind</item>
+        <item quantity="few">%d soicind</item>
+        <item quantity="many">%d soicind</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="other">%d seachtaine</item>
+        <item quantity="one">%d seachtain</item>
+        <item quantity="two">%d seachtaine</item>
+        <item quantity="few">%d seachtaine</item>
+        <item quantity="many">%d seachtaine</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="other">%d bliain</item>
+        <item quantity="one">%d bhliain</item>
+        <item quantity="two">%d bliain</item>
+        <item quantity="few">%d bliain</item>
+        <item quantity="many">%d bliain</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d míreanna</item>
+        <item quantity="one">%d mír</item>
+        <item quantity="two">%d míreanna</item>
+        <item quantity="few">%d míreanna</item>
+        <item quantity="many">%d míreanna</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d nóiméad</item>
+        <item quantity="one">%d nóiméad</item>
+        <item quantity="two">%d nóiméad</item>
+        <item quantity="few">%d nóiméad</item>
+        <item quantity="many">%d nóiméad</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="other">%d nóiméad roimhe sin</item>
+        <item quantity="one">%d nóiméad roimhe</item>
+        <item quantity="two">%d nóiméad roimhe sin</item>
+        <item quantity="few">%d nóiméad roimhe sin</item>
+        <item quantity="many">%d nóiméad roimhe sin</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d míonna</item>
+        <item quantity="one">%d mí</item>
+        <item quantity="two">%d míonna</item>
+        <item quantity="few">%d míonna</item>
+        <item quantity="many">%d míonna</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="other">%d mí roimhe</item>
+        <item quantity="one">%d mí roimhe sin</item>
+        <item quantity="two">%d mí roimhe</item>
+        <item quantity="few">%d mí roimhe</item>
+        <item quantity="many">%d mí roimhe</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="other">%d míreanna á mbogadh isteach san Araid Athchúrsála</item>
+        <item quantity="one">Ag bogadh %d mhír isteach san Araid Athchúrsála</item>
+        <item quantity="two">%d míreanna á mbogadh isteach san Araid Athchúrsála</item>
+        <item quantity="few">%d míreanna á mbogadh isteach san Araid Athchúrsála</item>
+        <item quantity="many">%d míreanna á mbogadh isteach san Araid Athchúrsála</item>
+    </plurals>
+    <plurals name="num_checked_items">
+        <item quantity="other">Sheiceáil %d míreanna</item>
+        <item quantity="one">Sheiceáil %d mír</item>
+        <item quantity="two">Sheiceáil %d míreanna</item>
+        <item quantity="few">Sheiceáil %d míreanna</item>
+        <item quantity="many">Sheiceáil %d míreanna</item>
+    </plurals>
+    <plurals name="row_counts">
+        <item quantity="other">%d rónna</item>
+        <item quantity="one">%d ró</item>
+        <item quantity="two">%d rónna</item>
+        <item quantity="few">%d rónna</item>
+        <item quantity="many">%d rónna</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d soicind</item>
+        <item quantity="one">%d soicind</item>
+        <item quantity="two">%d soicind</item>
+        <item quantity="few">%d soicind</item>
+        <item quantity="many">%d soicind</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="other">%d soicind roimh</item>
+        <item quantity="one">%d soicind roimhe sin</item>
+        <item quantity="two">%d soicind roimh</item>
+        <item quantity="few">%d soicind roimh</item>
+        <item quantity="many">%d soicind roimh</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="other">Rachaidh do thriail in éag i gceann %d laethanta.</item>
+        <item quantity="one">Rachaidh do thriail in éag i gceann %d lá.</item>
+        <item quantity="two">Rachaidh do thriail in éag i gceann %d laethanta.</item>
+        <item quantity="few">Rachaidh do thriail in éag i gceann %d laethanta.</item>
+        <item quantity="many">Rachaidh do thriail in éag i gceann %d laethanta.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d seachtaine</item>
+        <item quantity="one">%d seachtain</item>
+        <item quantity="two">%d seachtaine</item>
+        <item quantity="few">%d seachtaine</item>
+        <item quantity="many">%d seachtaine</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="other">%d seachtain roimh</item>
+        <item quantity="one">%d seachtain roimhe sin</item>
+        <item quantity="two">%d seachtain roimh</item>
+        <item quantity="few">%d seachtain roimh</item>
+        <item quantity="many">%d seachtain roimh</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="other">%d bliain</item>
+        <item quantity="one">%d bhliain</item>
+        <item quantity="two">%d bliain</item>
+        <item quantity="few">%d bliain</item>
+        <item quantity="many">%d bliain</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="other">%d bliain roimhe sin</item>
+        <item quantity="one">%d bhliain roimhe sin</item>
+        <item quantity="two">%d bliain roimhe sin</item>
+        <item quantity="few">%d bliain roimhe sin</item>
+        <item quantity="many">%d bliain roimhe sin</item>
+    </plurals>
+</resources>

@@ -1,0 +1,50 @@
+.class public final synthetic Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic f$0:Lorg/fossify/commons/models/contacts/Contact;
+
+.field public final synthetic f$1:Landroid/content/Context;
+
+.field public final synthetic f$2:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/fossify/commons/models/contacts/Contact;Landroid/content/Context;Lkotlin/jvm/internal/Ref$BooleanRef;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$0:Lorg/fossify/commons/models/contacts/Contact;
+
+    iput-object p2, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$1:Landroid/content/Context;
+
+    iput-object p3, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$2:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
+
+    .line 0
+    iget-object v0, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$0:Lorg/fossify/commons/models/contacts/Contact;
+
+    iget-object v1, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$1:Landroid/content/Context;
+
+    iget-object v2, p0, Lorg/fossify/commons/extensions/Context_contactsKt$$ExternalSyntheticLambda1;->f$2:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    invoke-static {v0, v1, v2}, Lorg/fossify/commons/extensions/Context_contactsKt;->$r8$lambda$bgNgqmhNnqKA-eeQbqpSu4DH0hU(Lorg/fossify/commons/models/contacts/Contact;Landroid/content/Context;Lkotlin/jvm/internal/Ref$BooleanRef;)Lkotlin/Unit;
+
+    move-result-object v0
+
+    return-object v0
+.end method

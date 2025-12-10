@@ -1,0 +1,174 @@
+.class final Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;
+.super Ljava/lang/Object;
+.source "OnSubscribeFlattenIterable.java"
+
+# interfaces
+.implements Lrx/Observable$OnSubscribe;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lrx/internal/operators/OnSubscribeFlattenIterable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = "OnSubscribeScalarFlattenIterable"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        "R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lrx/Observable$OnSubscribe<",
+        "TR;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final mapper:Lrx/functions/Func1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lrx/functions/Func1<",
+            "-TT;+",
+            "Ljava/lang/Iterable<",
+            "+TR;>;>;"
+        }
+    .end annotation
+.end field
+
+.field final value:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;Lrx/functions/Func1;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Lrx/functions/Func1<",
+            "-TT;+",
+            "Ljava/lang/Iterable<",
+            "+TR;>;>;)V"
+        }
+    .end annotation
+
+    .line 326
+    .local p0, "this":Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;, "Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable<TT;TR;>;"
+    .local p1, "value":Ljava/lang/Object;, "TT;"
+    .local p2, "mapper":Lrx/functions/Func1;, "Lrx/functions/Func1<-TT;+Ljava/lang/Iterable<+TR;>;>;"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 327
+    iput-object p1, p0, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->value:Ljava/lang/Object;
+
+    .line 328
+    iput-object p2, p0, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->mapper:Lrx/functions/Func1;
+
+    .line 329
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic call(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 321
+    .local p0, "this":Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;, "Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable<TT;TR;>;"
+    check-cast p1, Lrx/Subscriber;
+
+    invoke-virtual {p0, p1}, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->call(Lrx/Subscriber;)V
+
+    return-void
+.end method
+
+.method public call(Lrx/Subscriber;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lrx/Subscriber<",
+            "-TR;>;)V"
+        }
+    .end annotation
+
+    .line 336
+    .local p0, "this":Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;, "Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable<TT;TR;>;"
+    .local p1, "t":Lrx/Subscriber;, "Lrx/Subscriber<-TR;>;"
+    :try_start_0
+    iget-object v0, p0, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->mapper:Lrx/functions/Func1;
+
+    iget-object v1, p0, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->value:Ljava/lang/Object;
+
+    invoke-interface {v0, v1}, Lrx/functions/Func1;->call(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Iterable;
+
+    .line 338
+    .local v0, "it":Ljava/lang/Iterable;, "Ljava/lang/Iterable<+TR;>;"
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    .line 340
+    .local v1, "iterator":Ljava/util/Iterator;, "Ljava/util/Iterator<+TR;>;"
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 344
+    .end local v0    # "it":Ljava/lang/Iterable;, "Ljava/lang/Iterable<+TR;>;"
+    .local v2, "b":Z
+    nop
+
+    .line 346
+    if-nez v2, :cond_0
+
+    .line 347
+    invoke-virtual {p1}, Lrx/Subscriber;->onCompleted()V
+
+    .line 348
+    return-void
+
+    .line 351
+    :cond_0
+    new-instance v0, Lrx/internal/operators/OnSubscribeFromIterable$IterableProducer;
+
+    invoke-direct {v0, p1, v1}, Lrx/internal/operators/OnSubscribeFromIterable$IterableProducer;-><init>(Lrx/Subscriber;Ljava/util/Iterator;)V
+
+    invoke-virtual {p1, v0}, Lrx/Subscriber;->setProducer(Lrx/Producer;)V
+
+    .line 352
+    return-void
+
+    .line 341
+    .end local v1    # "iterator":Ljava/util/Iterator;, "Ljava/util/Iterator<+TR;>;"
+    .end local v2    # "b":Z
+    :catchall_0
+    move-exception v0
+
+    .line 342
+    .local v0, "ex":Ljava/lang/Throwable;
+    iget-object v1, p0, Lrx/internal/operators/OnSubscribeFlattenIterable$OnSubscribeScalarFlattenIterable;->value:Ljava/lang/Object;
+
+    invoke-static {v0, p1, v1}, Lrx/exceptions/Exceptions;->throwOrReport(Ljava/lang/Throwable;Lrx/Observer;Ljava/lang/Object;)V
+
+    .line 343
+    return-void
+.end method

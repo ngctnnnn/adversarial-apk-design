@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/backup_notes_scrollview" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/backup_notes_holder" android:paddingTop="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <org.fossify.commons.views.MyTextInputLayout android:id="@id/backup_notes_folder_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/activity_margin" android:hint="@string/folder" android:layout_marginStart="@dimen/activity_margin" android:layout_marginEnd="@dimen/activity_margin">
+            <com.google.android.material.textfield.TextInputEditText android:id="@id/backup_notes_folder" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/UnclickableEditText" />
+        </org.fossify.commons.views.MyTextInputLayout>
+        <org.fossify.commons.views.MyTextInputLayout android:id="@id/backup_notes_filename_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/filename_without_json" android:layout_marginStart="@dimen/activity_margin" android:layout_marginEnd="@dimen/activity_margin" app:endIconDrawable="@drawable/ic_info_vector" app:endIconMode="custom">
+            <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/bigger_text_size" android:id="@id/backup_notes_filename" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:inputType="textCapWords" android:textCursorDrawable="@null" />
+        </org.fossify.commons.views.MyTextInputLayout>
+    </LinearLayout>
+</ScrollView>

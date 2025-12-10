@@ -1,0 +1,129 @@
+.class Lrx/Single$13$1$1;
+.super Lrx/SingleSubscriber;
+.source "Single.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lrx/Single$13$1;->call()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lrx/SingleSubscriber<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$2:Lrx/Single$13$1;
+
+
+# direct methods
+.method constructor <init>(Lrx/Single$13$1;)V
+    .locals 0
+    .param p1, "this$2"    # Lrx/Single$13$1;
+
+    .line 2029
+    .local p0, "this":Lrx/Single$13$1$1;, "Lrx/Single$13$1$1;"
+    iput-object p1, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    invoke-direct {p0}, Lrx/SingleSubscriber;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 2
+    .param p1, "error"    # Ljava/lang/Throwable;
+
+    .line 2042
+    .local p0, "this":Lrx/Single$13$1$1;, "Lrx/Single$13$1$1;"
+    :try_start_0
+    iget-object v0, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v0, v0, Lrx/Single$13$1;->val$t:Lrx/SingleSubscriber;
+
+    invoke-virtual {v0, p1}, Lrx/SingleSubscriber;->onError(Ljava/lang/Throwable;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 2044
+    iget-object v0, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v0, v0, Lrx/Single$13$1;->val$w:Lrx/Scheduler$Worker;
+
+    invoke-virtual {v0}, Lrx/Scheduler$Worker;->unsubscribe()V
+
+    .line 2045
+    nop
+
+    .line 2046
+    return-void
+
+    .line 2044
+    :catchall_0
+    move-exception v0
+
+    iget-object v1, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v1, v1, Lrx/Single$13$1;->val$w:Lrx/Scheduler$Worker;
+
+    invoke-virtual {v1}, Lrx/Scheduler$Worker;->unsubscribe()V
+
+    throw v0
+.end method
+
+.method public onSuccess(Ljava/lang/Object;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 2033
+    .local p0, "this":Lrx/Single$13$1$1;, "Lrx/Single$13$1$1;"
+    .local p1, "value":Ljava/lang/Object;, "TT;"
+    :try_start_0
+    iget-object v0, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v0, v0, Lrx/Single$13$1;->val$t:Lrx/SingleSubscriber;
+
+    invoke-virtual {v0, p1}, Lrx/SingleSubscriber;->onSuccess(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 2035
+    iget-object v0, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v0, v0, Lrx/Single$13$1;->val$w:Lrx/Scheduler$Worker;
+
+    invoke-virtual {v0}, Lrx/Scheduler$Worker;->unsubscribe()V
+
+    .line 2036
+    nop
+
+    .line 2037
+    return-void
+
+    .line 2035
+    :catchall_0
+    move-exception v0
+
+    iget-object v1, p0, Lrx/Single$13$1$1;->this$2:Lrx/Single$13$1;
+
+    iget-object v1, v1, Lrx/Single$13$1;->val$w:Lrx/Scheduler$Worker;
+
+    invoke-virtual {v1}, Lrx/Scheduler$Worker;->unsubscribe()V
+
+    throw v0
+.end method

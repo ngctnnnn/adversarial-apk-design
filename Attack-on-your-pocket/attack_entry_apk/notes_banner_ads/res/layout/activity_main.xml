@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main_coordinator" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/main_toolbar" android:background="@color/color_primary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:menu="@menu/menu" app:titleTextAppearance="@style/AppTheme.ActionBar.TitleTextStyle" />
+    <LinearLayout android:orientation="vertical" android:id="@id/main_linear_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="?actionBarSize">
+        <include android:id="@id/search_wrapper" layout="@layout/search_bar" />
+        <org.fossify.commons.views.MyViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.viewpager.widget.PagerTabStrip android:layout_gravity="top" android:id="@id/pager_tab_strip" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </org.fossify.commons.views.MyViewPager>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

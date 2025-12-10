@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<org.fossify.commons.views.MyEditText android:gravity="top" android:id="@id/text_note_view" android:background="@null" android:padding="@dimen/activity_margin" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/insert_text_here" android:freezesText="true" android:inputType="textCapSentences|textMultiLine" android:textCursorDrawable="@null"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

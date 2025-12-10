@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="column_counts">
+        <item quantity="other">%d cột</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="other">LƯU Ý: Bạn sắp xoá %d thư mục</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="other">Đang xóa %d mục</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="other">%d tháng</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="other">%d tuần</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="other">%d năm</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d mục</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d tháng</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="other">Đang chuyển %d mục vào Thùng rác</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d thông báo mới</item>
+        <item quantity="one">%d thông báo mới</item>
+    </plurals>
+    <plurals name="row_counts">
+        <item quantity="other">%d hàng</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d tuần</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="other">%d năm</item>
+    </plurals>
+</resources>

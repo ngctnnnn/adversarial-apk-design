@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="by_days">
+        <item quantity="other">%d tagoj</item>
+        <item quantity="one">%d tago</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="other">%d horoj</item>
+        <item quantity="one">%d horo</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="other">%d minutoj</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="other">%d monatoj</item>
+        <item quantity="one">%d monato</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="other">%d sekundoj</item>
+        <item quantity="one">%d sekundo</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="other">%d semajnoj</item>
+        <item quantity="one">%d semajno</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="other">%d jaroj</item>
+        <item quantity="one">%d jaro</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="other">%d kolumnoj</item>
+        <item quantity="one">%d kolumno</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d tagoj</item>
+        <item quantity="one">%d tago</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="other">%d tagoj antaŭe</item>
+        <item quantity="one">%d tago antaŭe</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="other">%d kontaktojn</item>
+        <item quantity="one">%d kontakton</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="other">%d elementojn</item>
+        <item quantity="one">%d elementon</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="other">ATENTU: Vi forigas %d dosierujojn</item>
+        <item quantity="one">ATENTU: Vi forigas %d dosierujon</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="other">Forigo de %d elementoj</item>
+        <item quantity="one">Forigo de %d elemento</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d horoj</item>
+        <item quantity="one">%d horo</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="other">%d horoj antaŭe</item>
+        <item quantity="one">%d horo antaŭe</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">%d tagoj</item>
+        <item quantity="one">%d tago</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="other">%d horoj</item>
+        <item quantity="one">%d horo</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="other">%d minutoj</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="other">%d monatoj</item>
+        <item quantity="one">%d monato</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="other">%d sekundoj</item>
+        <item quantity="one">%d sekundo</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="other">%d semajnoj</item>
+        <item quantity="one">%d semajno</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="other">%d jaroj</item>
+        <item quantity="one">%d jaro</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d elementoj</item>
+        <item quantity="one">%d elemento</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutoj</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="other">%d minutoj antaŭe</item>
+        <item quantity="one">%d minuto antaŭe</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d monatoj</item>
+        <item quantity="one">%d monato</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="other">%d monatoj antaŭe</item>
+        <item quantity="one">%d monato antaŭe</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="other">Movado de %d elementoj al la rubujo</item>
+        <item quantity="one">Movado de %d elemento al la rubujo</item>
+    </plurals>
+    <plurals name="num_checked_items">
+        <item quantity="other">%d elementoj ŝaltitaj</item>
+        <item quantity="one">%d elemento ŝaltita</item>
+    </plurals>
+    <plurals name="row_counts">
+        <item quantity="other">%d vicoj</item>
+        <item quantity="one">%d vico</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekundoj</item>
+        <item quantity="one">%d sekundo</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="other">%d sekundoj antaŭe</item>
+        <item quantity="one">%d sekundo antaŭe</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="other">Via provo finiĝos en %d tagoj.</item>
+        <item quantity="one">Via provo finiĝos en %d tago.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d semajnoj</item>
+        <item quantity="one">%d semajno</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="other">%d semajnoj antaŭe</item>
+        <item quantity="one">%d semajno antaŭe</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="other">%d jaroj</item>
+        <item quantity="one">%d jaro</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="other">%d jaroj antaŭe</item>
+        <item quantity="one">%d jaro antaŭe</item>
+    </plurals>
+</resources>

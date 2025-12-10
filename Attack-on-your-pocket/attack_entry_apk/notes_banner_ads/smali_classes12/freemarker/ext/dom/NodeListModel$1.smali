@@ -1,0 +1,59 @@
+.class final Lfreemarker/ext/dom/NodeListModel$1;
+.super Ljava/lang/Object;
+.source "NodeListModel.java"
+
+# interfaces
+.implements Lfreemarker/template/ObjectWrapper;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lfreemarker/ext/dom/NodeListModel;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 60
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public wrap(Ljava/lang/Object;)Lfreemarker/template/TemplateModel;
+    .locals 1
+    .param p1, "obj"    # Ljava/lang/Object;
+
+    .line 63
+    instance-of v0, p1, Lfreemarker/ext/dom/NodeModel;
+
+    if-eqz v0, :cond_0
+
+    .line 64
+    move-object v0, p1
+
+    check-cast v0, Lfreemarker/ext/dom/NodeModel;
+
+    return-object v0
+
+    .line 66
+    :cond_0
+    move-object v0, p1
+
+    check-cast v0, Lorg/w3c/dom/Node;
+
+    invoke-static {v0}, Lfreemarker/ext/dom/NodeModel;->wrap(Lorg/w3c/dom/Node;)Lfreemarker/ext/dom/NodeModel;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/customization_coordinator" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/customization_toolbar" android:background="@color/color_primary" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:menu="@menu/menu_customization" app:title="@string/customize_colors" app:titleTextAppearance="@style/AppTheme.ActionBar.TitleTextStyle" />
+    <androidx.core.widget.NestedScrollView android:id="@id/customization_nested_scrollview" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="?actionBarSize" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/customization_holder" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/settings_theme_and_colors_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/theme_and_colors" style="@style/SettingsSectionLabelStyle" />
+            <RelativeLayout android:id="@id/customization_theme_holder" android:paddingTop="@dimen/bigger_margin" android:paddingBottom="@dimen/bigger_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/medium_margin" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_theme_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/theme" android:layout_centerVertical="true" android:layout_toStartOf="@id/customization_theme" />
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_theme" android:background="@null" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/customization_text_color_holder" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_text_color_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_color" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/customization_text_color" android:clickable="false" android:layout_width="@dimen/color_sample_size" android:layout_height="@dimen/color_sample_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/customization_background_color_holder" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_background_color_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/background_color" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/customization_background_color" android:clickable="false" android:layout_width="@dimen/color_sample_size" android:layout_height="@dimen/color_sample_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/customization_primary_color_holder" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_primary_color_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/primary_color" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/customization_primary_color" android:clickable="false" android:layout_width="@dimen/color_sample_size" android:layout_height="@dimen/color_sample_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/customization_accent_color_holder" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_accent_color_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/accent_color_white" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/customization_accent_color" android:clickable="false" android:layout_width="@dimen/color_sample_size" android:layout_height="@dimen/color_sample_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/customization_app_icon_color_holder" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderTextViewStyle">
+                <org.fossify.commons.views.MyTextView android:textSize="@dimen/normal_text_size" android:id="@id/customization_app_icon_color_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_icon_color" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/customization_app_icon_color" android:clickable="false" android:layout_width="@dimen/color_sample_size" android:layout_height="@dimen/color_sample_size" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/medium_margin" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <include android:id="@id/apply_to_all_divider" layout="@layout/divider" />
+            <TextView android:id="@id/settings_all_fossify_apps_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/all_fossify_apps" style="@style/SettingsSectionLabelStyle" />
+            <RelativeLayout android:id="@id/apply_to_all_holder" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/SettingsHolderSwitchStyle">
+                <org.fossify.commons.views.MyMaterialSwitch android:id="@id/apply_to_all_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/SettingsSwitchStyle" />
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/apply_to_all_switch" android:layout_alignParentStart="true">
+                    <org.fossify.commons.views.MyTextView android:id="@id/apply_to_all_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/apply_to_all_apps" style="@style/SettingsTextLabelStyle" />
+                    <org.fossify.commons.views.MyTextView android:id="@id/apply_to_all_note" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/requires_fossify_thank_you" style="@style/SettingsTextValueStyle" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,212 @@
+.class Lfreemarker/ext/beans/HashAdapter$1$1$1;
+.super Ljava/lang/Object;
+.source "HashAdapter.java"
+
+# interfaces
+.implements Ljava/util/Map$Entry;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lfreemarker/ext/beans/HashAdapter$1$1;->next()Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$2:Lfreemarker/ext/beans/HashAdapter$1$1;
+
+.field final synthetic val$key:Ljava/lang/Object;
+
+
+# direct methods
+.method constructor <init>(Lfreemarker/ext/beans/HashAdapter$1$1;Ljava/lang/Object;)V
+    .locals 0
+    .param p1, "this$2"    # Lfreemarker/ext/beans/HashAdapter$1$1;
+
+    .line 121
+    iput-object p1, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->this$2:Lfreemarker/ext/beans/HashAdapter$1$1;
+
+    iput-object p2, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->val$key:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 7
+    .param p1, "o"    # Ljava/lang/Object;
+
+    .line 139
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    .line 140
+    return v1
+
+    .line 141
+    :cond_0
+    move-object v0, p1
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    .line 142
+    .local v0, "e":Ljava/util/Map$Entry;
+    invoke-virtual {p0}, Lfreemarker/ext/beans/HashAdapter$1$1$1;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    .line 143
+    .local v2, "k1":Ljava/lang/Object;
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    .line 144
+    .local v3, "k2":Ljava/lang/Object;
+    if-eq v2, v3, :cond_1
+
+    if-eqz v2, :cond_2
+
+    invoke-virtual {v2, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    .line 145
+    :cond_1
+    invoke-virtual {p0}, Lfreemarker/ext/beans/HashAdapter$1$1$1;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    .line 146
+    .local v4, "v1":Ljava/lang/Object;
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v5
+
+    .line 147
+    .local v5, "v2":Ljava/lang/Object;
+    if-eq v4, v5, :cond_3
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {v4, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_2
+
+    goto :goto_0
+
+    .line 150
+    .end local v4    # "v1":Ljava/lang/Object;
+    .end local v5    # "v2":Ljava/lang/Object;
+    :cond_2
+    return v1
+
+    .line 148
+    .restart local v4    # "v1":Ljava/lang/Object;
+    .restart local v5    # "v2":Ljava/lang/Object;
+    :cond_3
+    :goto_0
+    const/4 v1, 0x1
+
+    return v1
+.end method
+
+.method public getKey()Ljava/lang/Object;
+    .locals 1
+
+    .line 124
+    iget-object v0, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->val$key:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public getValue()Ljava/lang/Object;
+    .locals 2
+
+    .line 129
+    iget-object v0, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->this$2:Lfreemarker/ext/beans/HashAdapter$1$1;
+
+    iget-object v0, v0, Lfreemarker/ext/beans/HashAdapter$1$1;->this$1:Lfreemarker/ext/beans/HashAdapter$1;
+
+    iget-object v0, v0, Lfreemarker/ext/beans/HashAdapter$1;->this$0:Lfreemarker/ext/beans/HashAdapter;
+
+    iget-object v1, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->val$key:Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Lfreemarker/ext/beans/HashAdapter;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    .line 155
+    invoke-virtual {p0}, Lfreemarker/ext/beans/HashAdapter$1$1$1;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 156
+    .local v0, "value":Ljava/lang/Object;
+    iget-object v1, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->val$key:Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    move v1, v2
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v1, p0, Lfreemarker/ext/beans/HashAdapter$1$1$1;->val$key:Ljava/lang/Object;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    :goto_0
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    .line 157
+    :cond_1
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    :goto_1
+    xor-int/2addr v1, v2
+
+    .line 156
+    return v1
+.end method
+
+.method public setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+    .param p1, "value"    # Ljava/lang/Object;
+
+    .line 134
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw v0
+.end method

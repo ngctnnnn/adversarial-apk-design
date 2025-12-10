@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<org.fossify.commons.views.MyTextView android:id="@id/date_time_pattern_info" android:paddingTop="@dimen/big_margin" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/date_time_pattern_info" android:textIsSelectable="true" android:paddingHorizontal="@dimen/big_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

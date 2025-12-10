@@ -1,0 +1,189 @@
+.class Lfreemarker/template/utility/JythonRuntime$1;
+.super Ljava/io/Writer;
+.source "JythonRuntime.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lfreemarker/template/utility/JythonRuntime;->getWriter(Ljava/io/Writer;Ljava/util/Map;)Ljava/io/Writer;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lfreemarker/template/utility/JythonRuntime;
+
+.field final synthetic val$buf:Ljava/lang/StringBuilder;
+
+.field final synthetic val$env:Lfreemarker/core/Environment;
+
+.field final synthetic val$out:Ljava/io/Writer;
+
+
+# direct methods
+.method constructor <init>(Lfreemarker/template/utility/JythonRuntime;Ljava/lang/StringBuilder;Ljava/io/Writer;Lfreemarker/core/Environment;)V
+    .locals 0
+    .param p1, "this$0"    # Lfreemarker/template/utility/JythonRuntime;
+
+    .line 43
+    iput-object p1, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    iput-object p2, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$buf:Ljava/lang/StringBuilder;
+
+    iput-object p3, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$out:Ljava/io/Writer;
+
+    iput-object p4, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$env:Lfreemarker/core/Environment;
+
+    invoke-direct {p0}, Ljava/io/Writer;-><init>()V
+
+    return-void
+.end method
+
+.method private interpretBuffer()V
+    .locals 5
+
+    .line 61
+    iget-object v0, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    monitor-enter v0
+
+    .line 62
+    :try_start_0
+    iget-object v1, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    invoke-static {v1}, Lfreemarker/template/utility/JythonRuntime;->access$000(Lfreemarker/template/utility/JythonRuntime;)Lorg/python/core/PySystemState;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lorg/python/core/PySystemState;->stdout:Lorg/python/core/PyObject;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 64
+    .local v1, "prevOut":Lorg/python/core/PyObject;
+    :try_start_1
+    iget-object v2, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    iget-object v3, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$out:Ljava/io/Writer;
+
+    invoke-virtual {v2, v3}, Lfreemarker/template/utility/JythonRuntime;->setOut(Ljava/io/Writer;)V
+
+    .line 65
+    iget-object v2, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    const-string v3, "env"
+
+    iget-object v4, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$env:Lfreemarker/core/Environment;
+
+    invoke-virtual {v2, v3, v4}, Lfreemarker/template/utility/JythonRuntime;->set(Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 66
+    iget-object v2, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    iget-object v3, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$buf:Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Lfreemarker/template/utility/JythonRuntime;->exec(Ljava/lang/String;)V
+
+    .line 67
+    iget-object v2, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$buf:Ljava/lang/StringBuilder;
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->setLength(I)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 69
+    :try_start_2
+    iget-object v2, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    invoke-virtual {v2, v1}, Lfreemarker/template/utility/JythonRuntime;->setOut(Lorg/python/core/PyObject;)V
+
+    .line 70
+    nop
+
+    .line 71
+    .end local v1    # "prevOut":Lorg/python/core/PyObject;
+    monitor-exit v0
+
+    .line 72
+    return-void
+
+    .line 69
+    .restart local v1    # "prevOut":Lorg/python/core/PyObject;
+    :catchall_0
+    move-exception v2
+
+    iget-object v3, p0, Lfreemarker/template/utility/JythonRuntime$1;->this$0:Lfreemarker/template/utility/JythonRuntime;
+
+    invoke-virtual {v3, v1}, Lfreemarker/template/utility/JythonRuntime;->setOut(Lorg/python/core/PyObject;)V
+
+    .line 70
+    throw v2
+
+    .line 71
+    .end local v1    # "prevOut":Lorg/python/core/PyObject;
+    :catchall_1
+    move-exception v1
+
+    monitor-exit v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    throw v1
+.end method
+
+
+# virtual methods
+.method public close()V
+    .locals 0
+
+    .line 57
+    invoke-direct {p0}, Lfreemarker/template/utility/JythonRuntime$1;->interpretBuffer()V
+
+    .line 58
+    return-void
+.end method
+
+.method public flush()V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 51
+    invoke-direct {p0}, Lfreemarker/template/utility/JythonRuntime$1;->interpretBuffer()V
+
+    .line 52
+    iget-object v0, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$out:Ljava/io/Writer;
+
+    invoke-virtual {v0}, Ljava/io/Writer;->flush()V
+
+    .line 53
+    return-void
+.end method
+
+.method public write([CII)V
+    .locals 1
+    .param p1, "cbuf"    # [C
+    .param p2, "off"    # I
+    .param p3, "len"    # I
+
+    .line 46
+    iget-object v0, p0, Lfreemarker/template/utility/JythonRuntime$1;->val$buf:Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1, p2, p3}, Ljava/lang/StringBuilder;->append([CII)Ljava/lang/StringBuilder;
+
+    .line 47
+    return-void
+.end method

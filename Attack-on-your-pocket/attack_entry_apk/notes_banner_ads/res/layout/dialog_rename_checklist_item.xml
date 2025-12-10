@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dialog_holder" android:paddingTop="@dimen/activity_margin" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/activity_margin" android:paddingEnd="@dimen/activity_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <org.fossify.commons.views.MyTextInputLayout android:id="@id/checklist_item_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/activity_margin" android:hint="@string/label">
+        <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/bigger_text_size" android:id="@id/checklist_item_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:inputType="textCapSentences" android:textCursorDrawable="@null" />
+    </org.fossify.commons.views.MyTextInputLayout>
+</LinearLayout>

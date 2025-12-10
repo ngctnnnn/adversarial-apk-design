@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="by_days">
+        <item quantity="other">%d дзён</item>
+        <item quantity="one">%d дзень</item>
+        <item quantity="few">%d дні</item>
+        <item quantity="many">%d дзён</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="other">%d гадзін</item>
+        <item quantity="one">%d гадзіну</item>
+        <item quantity="few">%d гадзіны</item>
+        <item quantity="many">%d гадзін</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="other">%d хвілін</item>
+        <item quantity="one">%d хвіліну</item>
+        <item quantity="few">%d хвіліны</item>
+        <item quantity="many">%d хвілін</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="other">%d месяцаў</item>
+        <item quantity="one">%d месяц</item>
+        <item quantity="few">%d месяца</item>
+        <item quantity="many">%d месяцаў</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="other">%d секунду</item>
+        <item quantity="one">%d секунду</item>
+        <item quantity="few">%d секунды</item>
+        <item quantity="many">%d секунду</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="other">%d тыдняў</item>
+        <item quantity="one">%d тыдзень</item>
+        <item quantity="few">%d тыдні</item>
+        <item quantity="many">%d тыдняў</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="other">%d гадоў</item>
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d гады</item>
+        <item quantity="many">%d гадоў</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="other">%d слупкоў</item>
+        <item quantity="one">%d слупок</item>
+        <item quantity="few">%d слупкі</item>
+        <item quantity="many">%d слупкоў</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d дзён</item>
+        <item quantity="one">%d дзень</item>
+        <item quantity="few">%d дні</item>
+        <item quantity="many">%d дзён</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="other">%d дзён да падзеі</item>
+        <item quantity="one">%d дзень да падзеі</item>
+        <item quantity="few">%d дні да падзеі</item>
+        <item quantity="many">%d дзён да падзеі</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="other">%d кантактаў</item>
+        <item quantity="one">%d кантакт</item>
+        <item quantity="few">%d кантакта</item>
+        <item quantity="many">%d кантактаў</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="other">%d элементаў</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элемента</item>
+        <item quantity="many">%d элементаў</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="other">ПАПЯРЭДЖАННЕ: Вы выдаляеце %d папак</item>
+        <item quantity="one">ПАПЯРЭДЖАННЕ: Вы выдаляеце %d папку</item>
+        <item quantity="few">ПАПЯРЭДЖАННЕ: Вы выдаляеце %d папкі</item>
+        <item quantity="many">ПАПЯРЭДЖАННЕ: Вы выдаляеце %d папак</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="other">Выдаленне %d элементаў</item>
+        <item quantity="one">Выдаленне %d элемента</item>
+        <item quantity="few">Выдаленне %d элементаў</item>
+        <item quantity="many">Выдаленне %d элементаў</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d гадзін</item>
+        <item quantity="one">%d гадзіна</item>
+        <item quantity="few">%d гадзіны</item>
+        <item quantity="many">%d гадзін</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="other">%d гадзін да падзеі</item>
+        <item quantity="one">%d гадзіна да падзеі</item>
+        <item quantity="few">%d гадзіны да падзеі</item>
+        <item quantity="many">%d гадзін да падзеі</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="other">%d дзён</item>
+        <item quantity="one">%d дзень</item>
+        <item quantity="few">%d дні</item>
+        <item quantity="many">%d дзён</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="other">%d гадзін</item>
+        <item quantity="one">%d гадзіну</item>
+        <item quantity="few">%d гадзіны</item>
+        <item quantity="many">%d гадзін</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="other">%d хвілін</item>
+        <item quantity="one">%d хвіліну</item>
+        <item quantity="few">%d хвіліны</item>
+        <item quantity="many">%d хвілін</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="other">%d месяцаў</item>
+        <item quantity="one">%d месяц</item>
+        <item quantity="few">%d месяцы</item>
+        <item quantity="many">%d месяцаў</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="other">%d секунд</item>
+        <item quantity="one">%d секунду</item>
+        <item quantity="few">%d секунды</item>
+        <item quantity="many">%d секунд</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="other">%d тыдняў</item>
+        <item quantity="one">%d тыдзень</item>
+        <item quantity="few">%d тыдні</item>
+        <item quantity="many">%d тыдняў</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="other">%d гадоў</item>
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d гады</item>
+        <item quantity="many">%d гадоў</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d элементаў</item>
+        <item quantity="one">%d элемент</item>
+        <item quantity="few">%d элемента</item>
+        <item quantity="many">%d элементаў</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d хвілін</item>
+        <item quantity="one">%d хвіліна</item>
+        <item quantity="few">%d хвіліны</item>
+        <item quantity="many">%d хвілін</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="other">%d хвілін да падзеі</item>
+        <item quantity="one">%d хвіліна да падзеі</item>
+        <item quantity="few">%d хвіліны да падзеі</item>
+        <item quantity="many">%d хвілін да падзеі</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d месяцаў</item>
+        <item quantity="one">%d месяц</item>
+        <item quantity="few">%d месяцы</item>
+        <item quantity="many">%d месяцаў</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="other">%d месяцаў да падзеі</item>
+        <item quantity="one">%d месяц да падзеі</item>
+        <item quantity="few">%d месяца да падзеі</item>
+        <item quantity="many">%d месяцаў да падзеі</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="other">%d элементаў перамяшчаюцца ў сметніцу</item>
+        <item quantity="one">%d элемент перамяшчаецца ў сметніцу</item>
+        <item quantity="few">%d элемента перамяшчаюцца ў сметніцу</item>
+        <item quantity="many">%d элементаў перамяшчаюцца ў сметніцу</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d новага апавяшчэння</item>
+        <item quantity="one">%d новае апавяшчэнне</item>
+        <item quantity="few">%d новыя апавяшчэнні</item>
+        <item quantity="many">%d новых апавяшчэнняў</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d секунд</item>
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунды</item>
+        <item quantity="many">%d секунд</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="other">%d секунд да падзеі</item>
+        <item quantity="one">%d секунда да падзеі</item>
+        <item quantity="few">%d секунды да падзеі</item>
+        <item quantity="many">%d секунд да падзеі</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d тыдняў</item>
+        <item quantity="one">%d тыдзень</item>
+        <item quantity="few">%d тыдні</item>
+        <item quantity="many">%d тыдняў</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="other">%d тыдняў да падзеі</item>
+        <item quantity="one">%d тыдзень да падзеі</item>
+        <item quantity="few">%d тыдні да падзеі</item>
+        <item quantity="many">%d тыдняў да падзеі</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="other">%d гадоў</item>
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d гады</item>
+        <item quantity="many">%d гадоў</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="other">%d гадоў да падзеі</item>
+        <item quantity="one">%d год да падзеі</item>
+        <item quantity="few">%d гады да падзеі</item>
+        <item quantity="many">%d гадоў да падзеі</item>
+    </plurals>
+</resources>
